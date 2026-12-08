@@ -11,7 +11,7 @@
 | サポート・プライバシーポリシー | https://kiyotake1229.github.io/anten/support.html （App Store のサポート URL。ポリシーは `#privacy`） |
 | 紹介ページ（営業・ポートフォリオ用） | https://kiyotake1229.github.io/anten/about.html （動画・絵コンテ・スクリーンショット・段位の紋章・つくり）／ 英語版 https://kiyotake1229.github.io/anten/about-en.html |
 | 開発確認用（Claude Artifact） | https://claude.ai/artifact/DqR5bVgq24rCGWqpfm8GVx （非公開。見るには共有設定が必要） |
-| iOS | Capacitor 7 → [`ios-app/`](ios-app/)。Bundle ID `work.ltv.anten`。GitHub Actions「iOS build check」で署名なしビルドが成功（最新 2026-10-27、v1.2・共有プラグイン込み。macos-26・Xcode 26。Simulator Debug / 実機 Release）。手順は [ios-app/岩崎さんへの引き渡し手順.md](ios-app/岩崎さんへの引き渡し手順.md) |
+| iOS | Capacitor 7 → [`ios-app/`](ios-app/)。Bundle ID `work.ltv.anten`。iOS 15 以上。**UIScene 対応済み（Xcode 27.2 でビルドし、iPhone 17 シミュレータ iOS 27 で動作確認。2026-12-08。docs #0014）**。GitHub Actions でも署名なしビルドを確認（macos-26・Xcode 26）。手順は [ios-app/岩崎さんへの引き渡し手順.md](ios-app/岩崎さんへの引き渡し手順.md) |
 | 本体 | `index.html`（約85KB。画像・音源ファイルなし。外部ライブラリなし） |
 | 自動テスト | `node tools/test.mjs`（40件。生成の公平性・1ラウンドの流れ・保存・鏡の列・日替わりとゴースト・設定・今週の集計・ベストに挑む・称号の画像） |
 | 通信 | なし（完全オフライン。外部フォントも使わない） |
@@ -105,6 +105,7 @@ App Store への申請手順は **[ios-app/岩崎さんへの引き渡し手順.
 - 紹介ページ: `docs/20261026_DOC_0011_ALL_紹介ページ（営業・ポートフォリオ用）.md`
 - 記録（上位10回と累計）: `docs/20261027_NEW_0012_APP_記録（端末内の上位10回と累計）.md`
 - 紹介ページの英語版: `docs/20261027_DOC_0013_ALL_紹介ページの英語版.md`
+- UIScene 対応とシミュレータでの動作確認: `docs/20261208_ENH_0014_IOS_UIScene対応とシミュレータでの動作確認.md`
 - 機能追加・バグ修正・改善をしたら、1件ごとに文書を足して `bash docs/manager/generate_docs_json.sh` を実行する
 
 ## 設計の線引き（これ以上複雑にしない）
