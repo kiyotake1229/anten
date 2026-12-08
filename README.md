@@ -76,12 +76,12 @@ App Store への申請手順は **[ios-app/岩崎さんへの引き渡し手順.
   .github/workflows/ios-build.yml  push ごとに署名なしの iOS ビルドを確認する
   資料/                   社内説明・営業用の素材（最初の10秒の動画 .webm / .png、絵コンテ .jpg）
   docs/                   開発ドキュメント（命名規則は docs/README.md）
-  .claude/launch.json     ローカル確認用サーバ（http://127.0.0.1:8795/）
+  .claude/launch.json     ローカル確認用サーバ（http://127.0.0.1:8797/）
 ```
 
 ## 開発
 
-- ローカル確認: このフォルダで `python3 -m http.server 8795 --bind 127.0.0.1` → http://127.0.0.1:8795/
+- ローカル確認: このフォルダで `python3 -m http.server 8797 --bind 127.0.0.1` → http://127.0.0.1:8797/
 - `index.html` を直したら `node tools/test.mjs` を実行する（全件 OK で終了コード 0）
 - キーボード（開発用）: `Space` 押しっぱなし = 触っている / `←` `→` = 移動 / `B` = 自動操縦 / `G` = 列の生成ログ / `P` = 一時停止
 - コンソール API: `__anten.simulate({seed, n, kind:'A'|'B'})`（画面なしで n 列ぶん進める）、`__anten.advance(秒)`（内部時間を進める）

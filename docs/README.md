@@ -98,7 +98,7 @@ bash docs/manager/generate_docs_json.sh
 
 | 環境 | URL |
 |------|-----|
-| ローカル | http://127.0.0.1:8795/ （このフォルダで `python3 -m http.server 8795 --bind 127.0.0.1`） |
+| ローカル | http://127.0.0.1:8797/ （このフォルダで `python3 -m http.server 8797 --bind 127.0.0.1`） |
 | 開発確認用 | Claude Artifact の URL（README に記載） |
 | 本番 | GitHub Pages の URL（公開後） |
 
