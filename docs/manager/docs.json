@@ -1,15 +1,25 @@
 {
-  "next_no": 15,
-  "total": 14,
-  "generated_at": "2026-12-08T19:26:49.516500",
+  "next_no": 16,
+  "total": 15,
+  "generated_at": "2026-12-15T11:11:15.489055",
   "documents": [
+    {
+      "no": 15,
+      "date": "2026-12-15",
+      "type": "BUG",
+      "category": "IOS",
+      "title": "起動画面が真っ黒になる不具合",
+      "filename": "20261215_BUG_0015_IOS_起動画面が真っ黒になる不具合.md",
+      "extension": "md",
+      "summary": "iOS アプリ「暗転」を iOS 27.2 で起動すると、起動画面が出ず、アプリの画面が出るまで真っ黒になる状態だった。原因は、起動画面の画像が 2732×2732 ピクセルで、iOS が起動画面に使える大きさの上限（25,000,000 バイト）を超えていたこと。画像を 2048×2048 に縮めて直した。アイコンを作り直すコマンド（`npm run icons`）の最後にも縮める手順を足し、G"
+    },
     {
       "no": 14,
       "date": "2026-12-08",
       "type": "ENH",
       "category": "IOS",
-      "title": "UIScene対応とシミュレータでの動作確認",
-      "filename": "20261208_ENH_0014_IOS_UIScene対応とシミュレータでの動作確認.md",
+      "title": "UIScene対応とシミュレータでの動作確認",
+      "filename": "20261208_ENH_0014_IOS_UIScene対応とシミュレータでの動作確認.md",
       "extension": "md",
       "summary": "手元に Xcode 27.2 が入ったので、iOS アプリをビルドして iPhone 17 シミュレータ（iOS 27）で動かした。最初は「iOS 27 の SDK でビルドした UIScene 非対応アプリは UIKit が起動直後に止める」という Capacitor 7 の既知の問題で終了したため、UIScene に対応した。あわせて最低対応 iOS を 15.0 に上げ（Xcode 27 の"
     },
